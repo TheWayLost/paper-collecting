@@ -16,7 +16,7 @@ Current default topic preset: **AI rendering**.
 ## Install
 
 ```powershell
-git clone <your-repo-url>
+git clone https://github.com/TheWayLost/paper-collecting
 cd paper-collecting
 python -m pip install -e .
 Copy-Item .env.example .env
